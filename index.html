@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#09090B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Telesco OS" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json?v=4" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=4" />
+  <link rel="shortcut icon" href="data:image/jpeg;base64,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" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4" />
+  <title>Telesco Tech — OS Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #09090B;
+      --bg-surface: #111114;
+      --bg-elevated: #18181D;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.14);
+      --accent: #3B82F6;
+      --accent-solid: #2563EB;
+      --accent-soft: rgba(37, 99, 235, 0.16);
+      --emerald: #10B981;
+      --emerald-soft: rgba(16, 185, 129, 0.15);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --purple: #A855F7;
+      --purple-soft: rgba(168, 85, 247, 0.16);
+      --danger: #EF4444;
+      --danger-soft: rgba(239, 68, 68, 0.16);
+      --text-main: #FAFAFA;
+      --text-muted: #A1A1AA;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --sidebar-w: 256px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      width: 100%; overflow-x: hidden;
+      background: var(--bg-canvas); color: var(--text-main);
+      font-family: 'Cairo', sans-serif; line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    body { min-height: 100dvh; padding-bottom: calc(84px + var(--safe-bottom)); }
+    .ltr { font-family: 'Plus Jakarta Sans', sans-serif; direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+    /* ========== SIDEBAR (DESKTOP FIXED / MOBILE DRAWER) ========== */
+    .drawer-backdrop {
+      position: fixed; inset: 0; z-index: 80;
+      background: rgba(0, 0, 0, 0.68); backdrop-filter: blur(5px);
+      display: none;
+    }
+    .drawer-backdrop.open { display: block; }
+
+    .sidebar {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 90;
+      width: min(82vw, 290px);
+      background: #0D0D11;
+      border-left: 1px solid var(--border-strong);
+      padding: calc(18px + var(--safe-top)) 14px calc(20px + var(--safe-bottom));
+      display: flex; flex-direction: column; gap: 6px;
+      transform: translateX(105%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      overflow-y: auto;
+    }
+    .sidebar.open { transform: translateX(0); }
+
+    .side-brand {
+      display: flex; align-items: center; gap: 11px;
+      padding: 6px 8px 16px; margin-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 11px; flex-shrink: 0;
+      overflow: hidden; border: 1px solid rgba(255,255,255,0.18);
+      background: #05070D;
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+    }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .side-section-label {
+      font-size: 11px; font-weight: 700; color: #71717A;
+      padding: 10px 10px 4px; letter-spacing: 0.2px;
+    }
+    .snav-btn {
+      width: 100%; background: transparent; border: none; color: var(--text-muted);
+      font-family: 'Cairo', sans-serif; font-size: 14px; font-weight: 700;
+      padding: 11px 12px; border-radius: 12px; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      transition: all 0.15s ease; text-align: right;
+    }
+    .snav-btn:hover { color: var(--text-main); background: rgba(255,255,255,0.05); }
+    .snav-btn.active { background: var(--accent-solid); color: #fff; box-shadow: 0 4px 16px rgba(37,99,235,0.32); }
+    .snav-left { display: flex; align-items: center; gap: 10px; }
+    .snav-btn svg { width: 19px; height: 19px; flex-shrink: 0; }
+    .snav-badge {
+      background: var(--danger); color: #fff; font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11px; font-weight: 800; min-width: 20px; height: 20px; padding: 0 6px;
+      border-radius: 999px; display: inline-flex; align-items: center; justify-content: center;
+    }
+    .snav-badge.zero { display: none; }
+    .snav-btn.active .snav-badge { background: #fff; color: var(--danger); }
+
+    /* ========== HEADER (APP BAR) ========== */
+    .app-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(9, 9, 11, 0.88);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+      padding-top: var(--safe-top);
+    }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto;
+      padding: 11px 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-title { font-size: 15.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-sub { font-size: 11.5px; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); flex-shrink: 0; }
+    .dot.syncing { background: var(--amber); animation: pulse 1s infinite; }
+    .dot.offline { background: #71717A; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .icon-btn {
+      width: 40px; height: 40px; border-radius: 11px; flex-shrink: 0;
+      background: var(--bg-surface); border: 1px solid var(--border-strong);
+      color: var(--text-main); display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.16s ease;
+    }
+    .icon-btn:active { transform: scale(0.94); background: var(--accent-soft); }
+    .icon-btn.spinning svg { animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ========== BOTTOM TAB BAR (MOBILE NATIVE) ========== */
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      background: rgba(17, 17, 20, 0.95);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid var(--border-strong);
+      padding: 7px 6px calc(7px + var(--safe-bottom));
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px;
+    }
+    .bnav-btn {
+      background: transparent; border: none; color: var(--text-muted);
+      font-family: 'Cairo', sans-serif; font-size: 10.5px; font-weight: 700;
+      padding: 6px 2px; border-radius: 12px; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+      position: relative; min-height: 48px; transition: color 0.15s ease, background 0.15s ease;
+    }
+    .bnav-btn svg { width: 21px; height: 21px; stroke-width: 2; }
+    .bnav-btn.active { color: #60A5FA; background: rgba(37, 99, 235, 0.14); }
+    .bnav-badge {
+      position: absolute; top: 3px; left: calc(50% - 20px);
+      background: var(--danger); color: #fff;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10px; font-weight: 800;
+      min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px;
+      display: inline-flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 0 2px #111114;
+    }
+    .bnav-badge.zero { display: none; }
+
+    /* ========== MAIN CONTAINER ========== */
+    .main-shell { width: 100%; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 18px 14px 32px; }
+    .view { display: none; animation: fadeIn 0.2s ease; }
+    .view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* ========== KPI GRID ========== */
+    .kpi-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+    .kpi-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px 15px; }
+    .kpi-label { font-size: 12px; color: var(--text-muted); font-weight: 600; margin-bottom: 4px; }
+    .kpi-val { font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif; font-size: 24px; font-weight: 800; line-height: 1.2; }
+    .kpi-sub { font-size: 11.5px; color: var(--text-muted); margin-top: 4px; }
+
+    .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px 0 12px; flex-wrap: wrap; }
+    .sec-title { font-size: 16px; font-weight: 800; }
+    .sec-sub { font-size: 12px; color: var(--text-muted); }
+
+    /* ========== HORIZONTAL CAROUSELS & GRIDS ========== */
+    .h-scroll { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: none; }
+    .h-scroll::-webkit-scrollbar { display: none; }
+
+    .prod-card {
+      flex: 0 0 82%; scroll-snap-align: start;
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 15px;
+    }
+    .prog-track { width: 100%; height: 6px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; margin: 10px 0 8px; }
+    .prog-fill { height: 100%; border-radius: 999px; background: var(--emerald); transition: width 0.35s ease; }
+
+    .partner-pill-card {
+      flex: 0 0 auto; scroll-snap-align: start; min-width: 124px;
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 13px 14px; cursor: pointer; position: relative;
+      transition: all 0.16s ease;
+    }
+    .partner-pill-card.selected {
+      border-color: var(--accent);
+      background: linear-gradient(180deg, rgba(37,99,235,0.18), var(--bg-elevated));
+    }
+    .p-avatar {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--accent-soft); color: #60A5FA;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 15px; margin-bottom: 8px;
+    }
+    .p-name { font-size: 14.5px; font-weight: 800; }
+    .p-dept { font-size: 11px; color: var(--text-muted); margin-bottom: 7px; }
+    .p-stats { font-size: 11.5px; color: var(--text-muted); display: flex; gap: 7px; }
+    .p-dot-urgent {
+      position: absolute; top: 10px; left: 10px;
+      background: var(--danger); color: #fff; font-size: 10px; font-weight: 800;
+      padding: 2px 7px; border-radius: 999px;
+    }
+
+    /* ========== PILLS & BUTTONS ========== */
+    .pill { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+    .pill-done { background: var(--emerald-soft); color: #34D399; }
+    .pill-active { background: var(--accent-soft); color: #60A5FA; }
+    .pill-wait { background: rgba(255,255,255,0.08); color: #D4D4D8; }
+    .pill-postponed { background: var(--amber-soft); color: #FBBF24; }
+    .pill-purple { background: var(--purple-soft); color: #C084FC; }
+    .pill-urgent { background: var(--danger-soft); color: #F87171; border: 1px solid rgba(239,68,68,0.35); }
+    .pill-prod { background: rgba(255,255,255,0.06); color: #E4E4E7; font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif; }
+
+    .filter-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 14px; scrollbar-width: none; }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .chip-btn, select {
+      flex-shrink: 0; background: var(--bg-surface); color: var(--text-main);
+      border: 1px solid var(--border-strong); border-radius: 10px;
+      padding: 8px 13px; font-family: 'Cairo', sans-serif; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; min-height: 38px;
+    }
+    .chip-btn.active { background: var(--accent-solid); border-color: var(--accent-solid); color: #fff; }
+    .btn-sheet-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: var(--bg-elevated); border: 1px solid var(--border-strong);
+      color: var(--text-main); text-decoration: none;
+      padding: 8px 13px; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+    }
+    .btn-primary-red {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      width: 100%; padding: 11px 16px; border-radius: 12px;
+      background: var(--danger); color: #fff; text-decoration: none;
+      font-size: 13.5px; font-weight: 800;
+    }
+
+    /* ========== CARDS (TASKS, IDEAS, ACCOUNTING) ========== */
+    .card-grid { display: flex; flex-direction: column; gap: 10px; }
+    .task-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 14px 15px; cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .task-card:active { background: var(--bg-elevated); border-color: var(--accent); }
+    .task-card.is-urgent { border-color: rgba(239, 68, 68, 0.45); background: linear-gradient(135deg, rgba(239,68,68,0.08), var(--bg-surface)); }
+    .tc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+    .tc-title { font-size: 14.5px; font-weight: 700; color: var(--text-main); margin-bottom: 8px; line-height: 1.5; }
+    .tc-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--text-muted); flex-wrap: wrap; }
+    .tc-note { margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--border); font-size: 12.5px; color: #D4D4D8; display: flex; align-items: flex-start; gap: 6px; }
+
+    .panel-box {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 15px; margin-bottom: 14px;
+    }
+    .row-line {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13.5px;
+    }
+    .row-line:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .acc-split { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 14px; }
+
+    .hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+    .hub-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 14px; text-decoration: none; color: var(--text-main);
+      display: flex; flex-direction: column; gap: 6px; transition: all 0.16s ease;
+    }
+    .hub-card:hover, .hub-card:active { border-color: var(--accent); background: var(--bg-elevated); }
+    .hub-tag { display: inline-flex; align-self: flex-start; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: #60A5FA; }
+    .hub-tag.gold { background: var(--amber-soft); color: #FBBF24; }
+    .hub-tag.green { background: var(--emerald-soft); color: #34D399; }
+    .hub-name { font-size: 13.5px; font-weight: 800; line-height: 1.4; }
+    .hub-sub { font-size: 11.5px; color: var(--text-muted); }
+
+    .alert-card {
+      background: linear-gradient(135deg, rgba(239,68,68,0.14), rgba(17,17,20,0.98));
+      border: 1px solid rgba(239,68,68,0.42); border-radius: 18px;
+      padding: 16px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .empty-state {
+      text-align: center; padding: 36px 16px; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px dashed var(--border-strong); border-radius: 16px; font-size: 14px;
+    }
+
+    /* ========== MODAL ========== */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 100; background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(6px); display: none; align-items: flex-end; justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-sheet {
+      width: 100%; max-width: 560px; max-height: 85dvh; overflow-y: auto;
+      background: var(--bg-surface); border-top: 1px solid var(--border-strong);
+      border-radius: 24px 24px 0 0; padding: 12px 20px calc(24px + var(--safe-bottom));
+      animation: slideUp 0.22s ease;
+    }
+    @keyframes slideUp { from { transform: translateY(30px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    .sheet-handle { width: 40px; height: 4px; background: rgba(255,255,255,0.2); border-radius: 999px; margin: 0 auto 14px; }
+    .modal-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13.5px; gap: 12px; }
+    .modal-row span:first-child { color: var(--text-muted); }
+
+    /* ========== DESKTOP & TABLET (>= 920px): PERMANENT RIGHT SIDEBAR ========== */
+    @media (min-width: 920px) {
+      body { padding-bottom: 40px; padding-right: var(--sidebar-w); }
+      .bottom-nav, #btn-open-drawer, .drawer-backdrop { display: none !important; }
+      .sidebar { width: var(--sidebar-w); transform: translateX(0) !important; }
+      .container { padding: 24px 28px 56px; }
+      .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+      .kpi-card { padding: 18px 20px; }
+      .kpi-val { font-size: 28px; }
+      .h-scroll.grid-products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; gap: 14px; }
+      .h-scroll.grid-partners { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; gap: 12px; }
+      .prod-card, .partner-pill-card { flex: none; width: auto; min-width: 0; }
+      .card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+      .acc-split { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .hub-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+      .alert-card { flex-direction: row; align-items: center; justify-content: space-between; padding: 20px; }
+      .btn-primary-red { width: auto; }
+      .modal-backdrop { align-items: center; padding: 20px; }
+      .modal-sheet { border-radius: 20px; border: 1px solid var(--border-strong); padding: 22px 24px; }
+      .sheet-handle { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- MOBILE DRAWER BACKDROP -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <!-- SIDEBAR NAVIGATION (FIXED ON DESKTOP, SLIDE-OVER ON MOBILE) -->
+  <aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية">
+    <div class="side-brand">
+      <div class="brand-mark"><img src="data:image/jpeg;base64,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" alt="Telesco Tech" /></div>
+      <div style="min-width:0;">
+        <div class="brand-title">Telesco Tech OS</div>
+        <div style="font-size:11px;color:var(--text-muted);">نظام تشغيل الشركة الموحد</div>
+      </div>
+    </div>
+
+    <div class="side-section-label">المتابعة اليومية</div>
+    <button class="snav-btn active" data-view="overview">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>الرئيسية</span>
+    </button>
+    <button class="snav-btn" data-view="calendar">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>كاليندر المهام</span>
+    </button>
+    <button class="snav-btn" data-view="partners">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>مهام الشركاء الـ 5</span>
+    </button>
+    <button class="snav-btn" data-view="alerts">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>الإشعارات الطارئة</span>
+      <span class="snav-badge zero" id="snav-alert-count">0</span>
+    </button>
+
+    <div class="side-section-label">الأقسام المرتبطة بـ Drive (مباشر)</div>
+    <button class="snav-btn" data-view="accounting">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>الحسابات والمالية</span>
+    </button>
+    <button class="snav-btn" data-view="ideas">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></svg>بنك الأفكار (5 شركاء)</span>
+    </button>
+    <button class="snav-btn" data-view="hub">
+      <span class="snav-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>مركز روابط السيستم</span>
+    </button>
+  </aside>
+
+  <div class="main-shell">
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <button class="icon-btn" id="btn-open-drawer" aria-label="فتح القائمة الجانبية">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <div class="brand-mark"><img src="data:image/jpeg;base64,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" alt="Telesco Tech Logo" /></div>
+          <div style="min-width:0;">
+            <div class="brand-title" id="header-page-title">Telesco Tech OS</div>
+            <div class="brand-sub">
+              <span class="dot" id="sync-dot"></span>
+              <span id="sync-label">جاري المزامنة...</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="btn-sync-now" aria-label="تحديث كل الشيتات" title="تحديث الآن">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- VIEW 1: OVERVIEW -->
+      <section id="view-overview" class="view active">
+        <div class="kpi-grid" id="overview-kpis"></div>
+
+        <div class="sec-head">
+          <div>
+            <div class="sec-title">المنتجات الرقمية الـ 3</div>
+            <div class="sec-sub">تقدم التنفيذ الفعلي لكل منتج</div>
+          </div>
+        </div>
+        <div class="h-scroll grid-products" id="products-strip"></div>
+
+        <div class="sec-head">
+          <div>
+            <div class="sec-title">الشركاء الخمسة</div>
+            <div class="sec-sub">اضغط على أي شريك لفتح مهامه اليومية</div>
+          </div>
+        </div>
+        <div class="h-scroll grid-partners" id="overview-partners"></div>
+      </section>
+
+      <!-- VIEW 2: CALENDAR / ALL TASKS -->
+      <section id="view-calendar" class="view">
+        <div class="sec-head" style="margin-top:0;">
+          <div>
+            <div class="sec-title">كاليندر ومهام الشركة</div>
+            <div class="sec-sub">تحديث حي من الـ 5 شيتات على Google Drive</div>
+          </div>
+        </div>
+        <div class="filter-row">
+          <select id="flt-partner"><option value="all">كل الشركاء</option></select>
+          <select id="flt-product">
+            <option value="all">كل المنتجات</option>
+            <option value="Reels to State">Reels to State</option>
+            <option value="Coaches Website">Coaches Website</option>
+            <option value="Real Estate Website">Real Estate Website</option>
+            <option value="Telesco Tech عام">Telesco Tech عام</option>
+          </select>
+          <select id="flt-status">
+            <option value="all">كل الحالات</option>
+            <option value="جاري التنفيذ">جاري التنفيذ</option>
+            <option value="مكتمل">مكتمل</option>
+            <option value="قيد الانتظار">قيد الانتظار</option>
+            <option value="مؤجل">مؤجل</option>
+            <option value="متأخر">متأخر</option>
+          </select>
+        </div>
+        <div class="card-grid" id="calendar-list"></div>
+      </section>
+
+      <!-- VIEW 3: PARTNERS HUB -->
+      <section id="view-partners" class="view">
+        <div class="h-scroll grid-partners" id="hub-partners-selector" style="margin-bottom:16px;"></div>
+        <div id="partner-detail-panel"></div>
+      </section>
+
+      <!-- VIEW 4: ACCOUNTING OS (LIVE SYNCED) -->
+      <section id="view-accounting" class="view">
+        <div class="sec-head" style="margin-top:0;">
+          <div>
+            <div class="sec-title">الحسابات والمالية (مباشر من Drive)</div>
+            <div class="sec-sub">أي تعديل في شيت الحسابات المجمع يسمع هنا تلقائياً</div>
+          </div>
+          <a class="btn-sheet-ghost" href="https://docs.google.com/spreadsheets/d/1UNoh0JE3Y5JoFKiTVN0fLymuczhJwzph4Chj2rWvWxI/edit" target="_blank" rel="noopener noreferrer">فتح شيت الحسابات ↗</a>
+        </div>
+
+        <div class="kpi-grid" id="acc-kpis"></div>
+
+        <div class="acc-split">
+          <div class="panel-box">
+            <div style="font-size:14.5px;font-weight:800;margin-bottom:8px;">أرصدة المحافظ والخزينة</div>
+            <div id="acc-wallets"></div>
+          </div>
+          <div class="panel-box">
+            <div style="font-size:14.5px;font-weight:800;margin-bottom:8px;">جاري الشركاء الخمسة (له / عليه)</div>
+            <div id="acc-partners"></div>
+          </div>
+        </div>
+
+        <div class="acc-split">
+          <div class="panel-box">
+            <div style="font-size:14.5px;font-weight:800;margin-bottom:8px;">أرباح وخسائر المنتجات الرقمية</div>
+            <div id="acc-products"></div>
+          </div>
+          <div class="panel-box">
+            <div style="font-size:14.5px;font-weight:800;margin-bottom:8px;">مصاريف الأقسام</div>
+            <div id="acc-depts"></div>
+          </div>
+        </div>
+
+        <div class="sec-head">
+          <div>
+            <div class="sec-title">سجل الحركات المالية (إيرادات ومصروفات)</div>
+            <div class="sec-sub">فلتر حسب النوع أو المنتج</div>
+          </div>
+        </div>
+        <div class="filter-row">
+          <select id="flt-tx-type">
+            <option value="all">كل الحركات</option>
+            <option value="إيراد">إيراد</option>
+            <option value="مصروف">مصروف</option>
+            <option value="مساهمة شريك">مساهمة شريك</option>
+            <option value="سلفة شريك">سلفة شريك</option>
+          </select>
+          <select id="flt-tx-prod">
+            <option value="all">كل المنتجات</option>
+            <option value="Reels to State">Reels to State</option>
+            <option value="Coaches Website">Coaches Website</option>
+            <option value="Real Estate Website">Real Estate Website</option>
+            <option value="Telesco Tech عام">Telesco Tech عام</option>
+          </select>
+        </div>
+        <div class="card-grid" id="acc-tx-list"></div>
+      </section>
+
+      <!-- VIEW 5: IDEAS BANK (5 PARTNERS — LIVE SYNCED) -->
+      <section id="view-ideas" class="view">
+        <div class="sec-head" style="margin-top:0;">
+          <div>
+            <div class="sec-title">بنك الأفكار وتطوير المنتجات</div>
+            <div class="sec-sub">اختر اسم الشريك لعرض الأفكار المسجلة باسمه مباشرة من الشيت</div>
+          </div>
+          <a class="btn-sheet-ghost" href="https://docs.google.com/spreadsheets/d/1PR0ZqSQJ0lH5Aq9INrnPv7ysaZxI4oie92eKUjeEJ8E/edit" target="_blank" rel="noopener noreferrer">إضافة فكرة في الشيت ↗</a>
+        </div>
+
+        <div class="h-scroll grid-partners" id="ideas-partners-selector" style="margin-bottom:14px;"></div>
+
+        <div class="filter-row">
+          <button class="chip-btn active" data-idea-partner="all" id="idea-btn-all">كل الشركاء</button>
+          <select id="flt-idea-prod">
+            <option value="all">كل المنتجات</option>
+            <option value="Reels to State">Reels to State</option>
+            <option value="Coaches Website">Coaches Website</option>
+            <option value="Real Estate Website">Real Estate Website</option>
+            <option value="منتج جديد مستقبلي">منتج جديد مستقبلي</option>
+          </select>
+          <select id="flt-idea-status">
+            <option value="all">كل الحالات</option>
+            <option value="فكرة جديدة">فكرة جديدة</option>
+            <option value="تحت الدراسة">تحت الدراسة</option>
+            <option value="معتمد للتنفيذ">معتمد للتنفيذ</option>
+            <option value="قيد التطوير">قيد التطوير</option>
+            <option value="تم الإطلاق">تم الإطلاق</option>
+          </select>
+        </div>
+
+        <div class="card-grid" id="ideas-list"></div>
+      </section>
+
+      <!-- VIEW 6: URGENT ALERTS -->
+      <section id="view-alerts" class="view">
+        <div class="sec-head" style="margin-top:0;">
+          <div>
+            <div class="sec-title">الإشعارات الطارئة (العلامة الحمراء)</div>
+            <div class="sec-sub">الملاحظات الطارئة التي تحتاج رد التيم ليدر اليوم</div>
+          </div>
+        </div>
+        <div id="alerts-list"></div>
+      </section>
+
+      <!-- VIEW 7: OS QUICK HUB -->
+      <section id="view-hub" class="view">
+        <div class="sec-head" style="margin-top:0;">
+          <div>
+            <div class="sec-title">مركز تشغيل تليسكو تيك (OS Hub)</div>
+            <div class="sec-sub">وصول فوري بضغطة واحدة لكل شيتات وفولدرات الشركة على Google Drive</div>
+          </div>
+        </div>
+        <div class="hub-grid">
+          <a class="hub-card" href="https://drive.google.com/drive/folders/16OKuol2orXdy4VcKN8nLbqxMvtxRWBcU" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag">الرئيسي</span><div class="hub-name">فولدر الشركة الكامل</div><div class="hub-sub ltr">Telesco Tech OS ↗</div>
+          </a>
+          <a class="hub-card" href="https://docs.google.com/spreadsheets/d/1UNoh0JE3Y5JoFKiTVN0fLymuczhJwzph4Chj2rWvWxI/edit" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag green">الحسابات</span><div class="hub-name">شيت الحسابات المجمع</div><div class="hub-sub">10 تبويبات مالية ↗</div>
+          </a>
+          <a class="hub-card" href="https://docs.google.com/spreadsheets/d/1PR0ZqSQJ0lH5Aq9INrnPv7ysaZxI4oie92eKUjeEJ8E/edit" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag green">الأفكار</span><div class="hub-name">بنك الأفكار والتطوير</div><div class="hub-sub ltr">Product Roadmap ↗</div>
+          </a>
+          <a class="hub-card" href="https://docs.google.com/document/d/1is9XFL0pGaHNCvECcCjDfv12Qfw7R__V7_TV2iDsCMw/edit" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag gold">الحوكمة</span><div class="hub-name">ميثاق الشركاء والسياسات</div><div class="hub-sub">القواعد ونظام العمل ↗</div>
+          </a>
+          <a class="hub-card" href="https://docs.google.com/spreadsheets/d/1iC28ulmJEVM7p7Lp1lpai_Yotnw415f0IMGQwUBn8Fk/edit" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag">القرارات</span><div class="hub-name">سجل القرارات والاجتماعات</div><div class="hub-sub ltr">Decision Log ↗</div>
+          </a>
+          <a class="hub-card" href="https://docs.google.com/spreadsheets/d/1Tra9mhEpESS8NqLOhtDunxdz67IWegwoWtlyQ9zdwMg/edit" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag gold">التقنية</span><div class="hub-name">سجل الأصول والتجديدات</div><div class="hub-sub">دومينات وسيرفرات ↗</div>
+          </a>
+          <a class="hub-card" href="https://drive.google.com/drive/folders/1P1MdCgNFGrmmCpu52znpNl9nlZWiSpJI" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag">العملاء</span><div class="hub-name">خزينة العملاء والتسليمات</div><div class="hub-sub ltr">Clients Vault ↗</div>
+          </a>
+          <a class="hub-card" href="https://drive.google.com/drive/folders/14wEgbRul7OuCjA1vXnh-0fYFl4ZffoHt" target="_blank" rel="noopener noreferrer">
+            <span class="hub-tag">العشوائي</span><div class="hub-name">القسم العشوائي (5 شركاء)</div><div class="hub-sub ltr">Random Dropzone ↗</div>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MOBILE NATIVE BOTTOM NAVIGATION -->
+  <nav class="bottom-nav" role="tablist">
+    <button class="bnav-btn active" data-view="overview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+      <span>الرئيسية</span>
+    </button>
+    <button class="bnav-btn" data-view="calendar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span>المهام</span>
+    </button>
+    <button class="bnav-btn" data-view="accounting">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>الحسابات</span>
+    </button>
+    <button class="bnav-btn" data-view="ideas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></svg>
+      <span>الأفكار</span>
+    </button>
+    <button class="bnav-btn" id="bnav-more-btn">
+      <span class="bnav-badge zero" id="bnav-alert-count">0</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>المزيد</span>
+    </button>
+  </nav>
+
+  <!-- TASK DETAIL MODAL -->
+  <div class="modal-backdrop" id="task-modal">
+    <div class="modal-sheet" id="task-modal-body"></div>
+  </div>
+
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+    }
+
+    const PARTNERS = [
+      { key: "abdullah", name: "عبدالله", dept: "Marketing", sheetId: "12ijfLgmSMtIe7n2M2qkr-HTvRs-cZaGBxnWwdqULBd0" },
+      { key: "hamada",   name: "حمادة",   dept: "Tech",      sheetId: "1k9hjIAzjexkNhjDOQiXcMQ-BHDpratzCHxI5RBzMGvI" },
+      { key: "mahmoud",  name: "محمود",   dept: "Tech",      sheetId: "1EVtr5eUYVXavWScbyYBj84s4GYhxW8op-0KheHaIUmc" },
+      { key: "islam",    name: "إسلام",   dept: "Sales",     sheetId: "1-_si7Ia6oKPAHZkuub3D3rUb_uJDpuYYbElyVbsXnT0" },
+      { key: "ehab",     name: "إيهاب",   dept: "Marketing", sheetId: "1lK3m1I6X_kKa0eXP-czYGu5dnx-M2n4dDCfpJjGDT1s" }
+    ];
+
+    const ACCOUNTING_SHEET_ID = "1UNoh0JE3Y5JoFKiTVN0fLymuczhJwzph4Chj2rWvWxI";
+    const IDEAS_SHEET_ID = "1PR0ZqSQJ0lH5Aq9INrnPv7ysaZxI4oie92eKUjeEJ8E";
+    const STORAGE_KEY = "telesco_tech_os_v4_cache";
+
+    const DEFAULT_STATE = {
+      tasks: {
+        abdullah: {
+          daily: [
+            { id: "ABD-001", created: "2026-12-31", source: "ذاتي", product: "Reels to State", task: "إعداد خطة محتوى الإطلاق الأولية وكتابة 5 هوكات إعلانية", status: "مكتمل", start: "2026-12-31", deadline: "2026-12-31", note: "تم رفع الملف في مجلد الماركتنج", priority: "عادي", replyStatus: "لا يوجد" },
+            { id: "ABD-002", created: "2027-01-01", source: "تيم ليدر", product: "Coaches Website", task: "مراجعة صفحة الهبوط وتجهيز نصوص الـ Copywriting قبل الإطلاق", status: "جاري التنفيذ", start: "2027-01-01", deadline: "2027-01-05", note: "نحتاج اعتماد التسعير النهائي للباقات اليوم قبل فتح الحملة", priority: "طارئ", replyStatus: "بانتظار الرد" },
+            { id: "ABD-003", created: "2027-01-01", source: "ذاتي", product: "Real Estate Website", task: "تجهيز بريف التصاميم الإعلانية مع إيهاب", status: "جاري التنفيذ", start: "2027-01-01", deadline: "2027-01-03", note: "بانتظار لقطات شاشة النسخة الجديدة من التيك", priority: "هام", replyStatus: "بانتظار الرد" }
+          ],
+          leader: [
+            { id: "TL-001", product: "Coaches Website", details: "مراجعة صفحة الهبوط وتجهيز نصوص الـ Copywriting بالكامل", timing: "فوراً بعد استلام رابط النسخة التجريبية", deadline: "2027-01-05", migrated: "تم الترحيل" }
+          ]
+        },
+        hamada: {
+          daily: [
+            { id: "HAM-001", created: "2026-12-31", source: "ذاتي", product: "Coaches Website", task: "رفع النسخة التجريبية لصفحة الهبوط وربط نموذج الحجز", status: "مكتمل", start: "2026-12-31", deadline: "2026-12-31", note: "الرابط مرفوع في مجلد التيك", priority: "عادي", replyStatus: "لا يوجد" },
+            { id: "HAM-002", created: "2027-01-01", source: "ذاتي", product: "Real Estate Website", task: "بناء قاعدة بيانات العقارات وفلتر البحث المتقدم", status: "جاري التنفيذ", start: "2027-01-01", deadline: "2027-01-04", note: "نحتاج تجديد استضافة السيرفر قبل يوم 3 يناير", priority: "طارئ", replyStatus: "بانتظار الرد" }
+          ],
+          leader: []
+        },
+        mahmoud: {
+          daily: [
+            { id: "MAH-001", created: "2026-12-31", source: "ذاتي", product: "Reels to State", task: "تطوير واجهة استعراض الريلز وتحسين سرعة التحميل على الموبايل", status: "مكتمل", start: "2026-12-31", deadline: "2026-12-31", note: "سرعة التحميل وصلت 94 على Lighthouse", priority: "عادي", replyStatus: "لا يوجد" },
+            { id: "MAH-002", created: "2027-01-01", source: "ذاتي", product: "Coaches Website", task: "ربط بوابة الدفع الإلكتروني واختبار صفحات الشكر", status: "جاري التنفيذ", start: "2027-01-01", deadline: "2027-01-05", note: "جاري اختبار Sandbox", priority: "هام", replyStatus: "لا يوجد" }
+          ],
+          leader: []
+        },
+        islam: {
+          daily: [
+            { id: "ISL-001", created: "2026-12-31", source: "ذاتي", product: "Reels to State", task: "إعداد قائمة 30 شركة عقارية مستهدفة وسكريبت مكالمة الإغلاق", status: "مكتمل", start: "2026-12-31", deadline: "2026-12-31", note: "تم حفظ القائمة في مجلد السيلز", priority: "عادي", replyStatus: "لا يوجد" },
+            { id: "ISL-002", created: "2027-01-01", source: "ذاتي", product: "Coaches Website", task: "متابعة 10 كوتشات مهتمين وتحديد مواعيد مكالمات ديمو", status: "جاري التنفيذ", start: "2027-01-01", deadline: "2027-01-04", note: "3 كوتشات طلبوا معرفة تفاصيل التقسيط", priority: "هام", replyStatus: "بانتظار الرد" }
+          ],
+          leader: []
+        },
+        ehab: {
+          daily: [
+            { id: "EHA-001", created: "2026-12-31", source: "ذاتي", product: "Reels to State", task: "تصميم 6 قوالب بوستات وكفرات ريلز بالهوية البصرية للمنتج", status: "مكتمل", start: "2026-12-31", deadline: "2026-12-31", note: "تم رفع الملفات النهائية في مجلد Marketing", priority: "عادي", replyStatus: "لا يوجد" },
+            { id: "EHA-002", created: "2027-01-01", source: "ذاتي", product: "Coaches Website", task: "إعداد هيكل حملة Meta Ads وتحديد الجماهير المستهدفة", status: "جاري التنفيذ", start: "2027-01-01", deadline: "2027-01-05", note: "جاري تجهيز البيكسل واختبار الأحداث مع محمود", priority: "عادي", replyStatus: "لا يوجد" }
+          ],
+          leader: []
+        }
+      },
+      accounting: {
+        tx: [
+          { id: "TX-001", date: "2027-01-01", type: "مساهمة شريك", amount: 20000, wallet: "إنستا باي", actor: "عبدالله", target: "خزينة الشركة", dept: "Admin-Legal", product: "Telesco Tech عام", desc: "دفعة تأسيسية أولى لتمويل الإطلاق", verified: "نعم" },
+          { id: "TX-002", date: "2027-01-01", type: "مصروف", amount: 3500, wallet: "إنستا باي", actor: "حمادة", target: "شركة الاستضافة", dept: "Tech", product: "Real Estate Website", desc: "تجديد استضافة السيرفر والدومين (مدفوع من جيب حمادة)", verified: "نعم" },
+          { id: "TX-003", date: "2027-01-01", type: "مصروف", amount: 5000, wallet: "حساب بنكي", actor: "عبدالله", target: "Meta Ads", dept: "Marketing", product: "Reels to State", desc: "ميزانية اختبار إعلانات الإطلاق", verified: "نعم" },
+          { id: "TX-004", date: "2027-01-01", type: "مصروف", amount: 4000, wallet: "كاش في اليد", actor: "إسلام", target: "مكتب المحامي والغرفة التجارية", dept: "Admin-Legal", product: "Telesco Tech عام", desc: "رسوم إجراءات السجل التجاري", verified: "نعم" },
+          { id: "TX-005", date: "2027-01-01", type: "إيراد", amount: 18000, wallet: "إنستا باي", actor: "عميل تجريبي", target: "خزينة الشركة", dept: "Sales", product: "Coaches Website", desc: "دفعة اشتراك عميل أول لباقة موقع كوتش", verified: "نعم" }
+        ],
+        partners: [
+          { name: "عبدالله", paid: 25000, took: 0, net: 25000, status: "له (دائن)" },
+          { name: "حمادة", paid: 3500, took: 0, net: 3500, status: "له (دائن)" },
+          { name: "محمود", paid: 0, took: 0, net: 0, status: "متوازن" },
+          { name: "إسلام", paid: 4000, took: 0, net: 4000, status: "له (دائن)" },
+          { name: "إيهاب", paid: 0, took: 0, net: 0, status: "متوازن" }
+        ],
+        products: [
+          { name: "Coaches Website", rev: 18000, exp: 0, net: 18000, margin: "100.0%" },
+          { name: "Real Estate Website", rev: 0, exp: 3500, net: -3500, margin: "0.0%" },
+          { name: "Reels to State", rev: 0, exp: 5000, net: -5000, margin: "0.0%" },
+          { name: "Telesco Tech عام", rev: 0, exp: 4000, net: -4000, margin: "0.0%" }
+        ],
+        depts: [
+          { name: "Marketing", exp: 5000, pct: "40.0%" },
+          { name: "Admin-Legal", exp: 4000, pct: "32.0%" },
+          { name: "Tech", exp: 3500, pct: "28.0%" },
+          { name: "Sales", exp: 0, pct: "0.0%" }
+        ]
+      },
+      ideas: [
+        { id: "FEAT-001", date: "2027-01-01", product: "Reels to State", category: "تحسين أداء/سرعة", desc: "تحسين سرعة معاينة الفيديو على شبكات الموبايل البطيئة", source: "قسم البرمجة", impact: "5", effort: "4", priority: "عالي P1", status: "قيد التطوير", techOwner: "محمود", version: "v1.1", notes: "يرفع معدل التحويل للمعلنين", partner: "محمود" },
+        { id: "FEAT-002", date: "2027-01-01", product: "Coaches Website", category: "ميزة جديدة", desc: "إضافة خيار حجز استشارة مدفوعة وربط تلقائي بواتساب الكوتش", source: "قسم المبيعات", impact: "5", effort: "3", priority: "عاجل P0", status: "معتمد للتنفيذ", techOwner: "حمادة", version: "v1.2", notes: "طلب متكرر من 3 كوتشات في مكالمات إسلام", partner: "إسلام" },
+        { id: "FEAT-003", date: "2027-01-01", product: "Real Estate Website", category: "تحسين تجربة مستخدم UX", desc: "إضافة فلتر بحث بالخريطة والتقسيط الشهري المباشر", source: "عميل فعلي", impact: "4", effort: "3", priority: "متوسط P2", status: "تحت الدراسة", techOwner: "غير محدد", version: "v2.0", notes: "يعطي ميزة تنافسية قوية للوسطاء", partner: "حمادة" },
+        { id: "FEAT-004", date: "2027-01-01", product: "Coaches Website", category: "ميزة جديدة", desc: "إضافة صفحة دراسات حالة وتقييمات متدربين جاهزة لرفع معدل التحويل", source: "قسم التسويق", impact: "5", effort: "4", priority: "عالي P1", status: "معتمد للتنفيذ", techOwner: "حمادة", version: "v1.2", notes: "تزيد ثقة الكوتش قبل الحجز", partner: "عبدالله" },
+        { id: "FEAT-005", date: "2027-01-01", product: "Reels to State", category: "تحسين تجربة مستخدم UX", desc: "إضافة قوالب ألوان وخطوط عربية جاهزة للريلز العقارية بنقرة واحدة", source: "قسم التسويق", impact: "4", effort: "4", priority: "عالي P1", status: "تحت الدراسة", techOwner: "محمود", version: "v1.2", notes: "تقلل وقت تجهيز الريل للعميل للنصف", partner: "إيهاب" }
+      ]
+    };
+
+    let appState = {
+      data: loadCache(),
+      selectedPartner: "abdullah",
+      partnerSubTab: "all",
+      selectedIdeaPartner: "all"
+    };
+
+    function loadCache() {
+      try { const r = localStorage.getItem(STORAGE_KEY); if (r) return JSON.parse(r); } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    function parseNum(v) {
+      if (typeof v === "number") return v;
+      if (!v) return 0;
+      const cleaned = String(v).replace(/[^0-9.-]/g, "");
+      const n = parseFloat(cleaned);
+      return isNaN(n) ? 0 : n;
+    }
+
+    function fmtEgp(n) {
+      return Number(n || 0).toLocaleString("en-US", { maximumFractionDigits: 0 }) + " ج.م";
+    }
+
+    function fetchGvizJsonp(sheetId, sheetName) {
+      return new Promise((resolve, reject) => {
+        const cb = "__gviz_" + Math.random().toString(36).slice(2);
+        const s = document.createElement("script");
+        const t = setTimeout(() => { clean(); reject(new Error("timeout")); }, 8000);
+        function clean() { clearTimeout(t); delete window[cb]; if (s.parentNode) s.parentNode.removeChild(s); }
+        window[cb] = (resp) => { clean(); if (resp && resp.table) resolve(resp.table); else reject(new Error("bad")); };
+        s.src = `https://docs.google.com/spreadsheets/d/${encodeURIComponent(sheetId)}/gviz/tq?tqx=responseHandler:${cb}&sheet=${encodeURIComponent(sheetName)}&t=${Date.now()}`;
+        s.onerror = () => { clean(); reject(new Error("err")); };
+        document.head.appendChild(s);
+      });
+    }
+
+    function cv(row, i) {
+      const c = row && row.c && row.c[i];
+      if (!c) return "";
+      if (c.f) return String(c.f).trim();
+      return c.v !== null && c.v !== undefined ? String(c.v).trim() : "";
+    }
+
+    function parseDaily(table) {
+      return (table.rows || []).map(r => ({
+        id: cv(r,0), created: cv(r,1), source: cv(r,2), product: cv(r,3), task: cv(r,4),
+        status: cv(r,5), start: cv(r,6), deadline: cv(r,7), completed: cv(r,8),
+        note: cv(r,9), priority: cv(r,10), replyStatus: cv(r,11), reply: cv(r,12)
+      })).filter(x => (x.id || x.task) && x.id !== "معرّف المهمة" && x.id !== "معرف المهمة");
+    }
+
+    function parseLeader(table) {
+      return (table.rows || []).map(r => ({
+        id: cv(r,0), date: cv(r,1), type: cv(r,2), product: cv(r,3), details: cv(r,4),
+        timing: cv(r,5), deadline: cv(r,6), priority: cv(r,7), migrated: cv(r,8)
+      })).filter(x => (x.id || x.details) && x.id !== "رقم التكليف");
+    }
+
+    function parseAccountingTx(table) {
+      return (table.rows || []).map(r => ({
+        id: cv(r,0), date: cv(r,1), type: cv(r,2), amount: parseNum(cv(r,3)),
+        wallet: cv(r,4), actor: cv(r,5), target: cv(r,6), dept: cv(r,7),
+        product: cv(r,9), desc: cv(r,11), verified: cv(r,13)
+      })).filter(x => x.id && x.id !== "رقم الحركة");
+    }
+
+    function parseAccountingPartners(table) {
+      return (table.rows || []).map(r => ({
+        name: cv(r,0), paid: parseNum(cv(r,1)), took: parseNum(cv(r,2)), net: parseNum(cv(r,3)), status: cv(r,4)
+      })).filter(x => x.name && x.name !== "الشريك" && x.name !== "الإجمالي");
+    }
+
+    function parseAccountingProducts(table) {
+      return (table.rows || []).map(r => ({
+        name: cv(r,0), rev: parseNum(cv(r,1)), exp: parseNum(cv(r,2)), net: parseNum(cv(r,3)), margin: cv(r,4)
+      })).filter(x => x.name && x.name !== "المنتج / مركز التكلفة" && x.name !== "الإجمالي");
+    }
+
+    function parseAccountingDepts(table) {
+      return (table.rows || []).map(r => ({
+        name: cv(r,0), exp: parseNum(cv(r,1)), pct: cv(r,2)
+      })).filter(x => x.name && x.name !== "القسم" && x.name !== "الإجمالي");
+    }
+
+    function parseIdeasTable(table) {
+      const rows = table.rows || [];
+      let headerIdx = -1;
+      let colOffset = 0;
+      for (let i = 0; i < Math.min(rows.length, 12); i++) {
+        const c0 = cv(rows[i], 0), c1 = cv(rows[i], 1);
+        if (c0.includes("كود الميزة")) { headerIdx = i; colOffset = 0; break; }
+        if (c1.includes("كود الميزة")) { headerIdx = i; colOffset = 1; break; }
+      }
+      const start = headerIdx >= 0 ? headerIdx + 1 : 0;
+      const out = [];
+      for (let i = start; i < rows.length; i++) {
+        const r = rows[i];
+        const id = cv(r, colOffset + 0);
+        const desc = cv(r, colOffset + 4);
+        if ((!id && !desc) || id.includes("كود الميزة") || id.includes("إجمالي")) continue;
+        let partner = cv(r, colOffset + 14);
+        if (!partner) {
+          const tech = cv(r, colOffset + 10);
+          if (PARTNERS.some(p => p.name === tech)) partner = tech;
+        }
+        out.push({
+          id, date: cv(r, colOffset + 1), product: cv(r, colOffset + 2),
+          category: cv(r, colOffset + 3), desc, source: cv(r, colOffset + 5),
+          impact: cv(r, colOffset + 6), effort: cv(r, colOffset + 7),
+          priority: cv(r, colOffset + 8), status: cv(r, colOffset + 9),
+          techOwner: cv(r, colOffset + 10), version: cv(r, colOffset + 11),
+          notes: cv(r, colOffset + 13), partner: partner || "عام"
+        });
+      }
+      return out;
+    }
+
+    async function syncAll(silent) {
+      const btn = document.getElementById("btn-sync-now");
+      const dot = document.getElementById("sync-dot");
+      const lbl = document.getElementById("sync-label");
+      btn.classList.add("spinning");
+      dot.className = "dot syncing";
+      lbl.textContent = "جاري المزامنة...";
+
+      let okCount = 0;
+      const next = JSON.parse(JSON.stringify(appState.data));
+
+      // 1. Sync 5 Partner Task Sheets
+      const taskPromises = PARTNERS.map(async (p) => {
+        try {
+          const [d, l] = await Promise.all([
+            fetchGvizJsonp(p.sheetId, "المهام_اليومية"),
+            fetchGvizJsonp(p.sheetId, "مهام_التيم_ليدر")
+          ]);
+          const pd = parseDaily(d), pl = parseLeader(l);
+          if (pd.length || pl.length) { next.tasks[p.key] = { daily: pd, leader: pl }; okCount++; }
+        } catch (e) {}
+      });
+
+      // 2. Sync Master Accounting OS Sheet
+      const accPromise = (async () => {
+        try {
+          const [txT, partT, prodT, deptT] = await Promise.all([
+            fetchGvizJsonp(ACCOUNTING_SHEET_ID, "سجل_الحركات"),
+            fetchGvizJsonp(ACCOUNTING_SHEET_ID, "جاري_الشركاء"),
+            fetchGvizJsonp(ACCOUNTING_SHEET_ID, "أرباح_المنتجات"),
+            fetchGvizJsonp(ACCOUNTING_SHEET_ID, "مصاريف_الأقسام")
+          ]);
+          const tx = parseAccountingTx(txT);
+          const partners = parseAccountingPartners(partT);
+          const products = parseAccountingProducts(prodT);
+          const depts = parseAccountingDepts(deptT);
+          if (tx.length || partners.length) {
+            next.accounting = { tx, partners, products, depts };
+            okCount++;
+          }
+        } catch (e) {}
+      })();
+
+      // 3. Sync Ideas / Product Roadmap Sheet
+      const ideasPromise = (async () => {
+        try {
+          const ideasT = await fetchGvizJsonp(IDEAS_SHEET_ID, "خارطة_التطوير_والأفكار");
+          const parsed = parseIdeasTable(ideasT);
+          if (parsed.length) { next.ideas = parsed; okCount++; }
+        } catch (e) {}
+      })();
+
+      await Promise.all([...taskPromises, accPromise, ideasPromise]);
+
+      btn.classList.remove("spinning");
+      if (okCount > 0) {
+        appState.data = next;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); } catch (e) {}
+        dot.className = "dot";
+        const now = new Date().toLocaleTimeString("ar-EG", { hour: "2-digit", minute: "2-digit" });
+        lbl.textContent = `متزامن (${okCount}/7 شيتات) · ${now}`;
+      } else {
+        dot.className = "dot offline";
+        lbl.textContent = silent ? "نسخة محفوظة (فعّل العرض بالرابط)" : "فعّل العرض بالرابط للشيتات";
+      }
+      renderAll();
+    }
+
+    function allTasks() {
+      const arr = [];
+      PARTNERS.forEach(p => {
+        ((appState.data.tasks[p.key] && appState.data.tasks[p.key].daily) || []).forEach((r, idx) => {
+          arr.push({ ...r, uid: `${p.key}_${idx}`, partnerKey: p.key, partnerName: p.name, partnerDept: p.dept, sheetId: p.sheetId });
+        });
+      });
+      return arr;
+    }
+
+    function statusPill(st) {
+      if (st === "مكتمل" || st === "تم الإطلاق") return `<span class="pill pill-done">${st}</span>`;
+      if (st === "جاري التنفيذ" || st === "قيد التطوير" || st === "معتمد للتنفيذ") return `<span class="pill pill-active">${st}</span>`;
+      if (st === "مؤجل" || st === "تحت الدراسة") return `<span class="pill pill-postponed">${st}</span>`;
+      if (st === "متأخر" || st === "ملغي" || st === "مرفوض") return `<span class="pill pill-urgent">${st}</span>`;
+      return `<span class="pill pill-wait">${st || "قيد الانتظار"}</span>`;
+    }
+
+    function taskCardHtml(t) {
+      const isUrg = t.priority === "طارئ" && t.replyStatus !== "تم الرد";
+      return `
+        <article class="task-card ${isUrg ? 'is-urgent' : ''}" data-open-task="${t.uid}">
+          <div class="tc-top">
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+              <strong style="font-size:13px;">${t.partnerName}</strong>
+              <span class="pill pill-prod">${t.product}</span>
+              ${t.source === "تيم ليدر" ? '<span class="pill pill-active">تيم ليدر</span>' : ''}
+            </div>
+            ${statusPill(t.status)}
+          </div>
+          <div class="tc-title">${t.task}</div>
+          <div class="tc-meta">
+            <span>الموعد: <strong class="ltr">${t.deadline || "—"}</strong></span>
+            <span class="ltr">${t.id}</span>
+          </div>
+          ${t.note ? `<div class="tc-note">${t.priority === "طارئ" ? '<span class="pill pill-urgent">طارئ</span>' : ''}<span>${t.note}</span></div>` : ''}
+        </article>
+      `;
+    }
+
+    function renderAll() {
+      const tasks = allTasks();
+      const alerts = tasks.filter(t => t.priority === "طارئ" && t.replyStatus !== "تم الرد");
+
+      ["snav-alert-count", "bnav-alert-count"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.textContent = alerts.length; el.classList.toggle("zero", alerts.length === 0); }
+      });
+
+      const total = tasks.length;
+      const done = tasks.filter(t => t.status === "مكتمل").length;
+      const active = tasks.filter(t => t.status === "جاري التنفيذ").length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById("overview-kpis").innerHTML = `
+        <div class="kpi-card"><div class="kpi-label">إجمالي المهام</div><div class="kpi-val">${total}</div><div class="kpi-sub">5 شركاء · 3 منتجات</div></div>
+        <div class="kpi-card"><div class="kpi-label">المكتمل</div><div class="kpi-val" style="color:#34D399">${done}</div><div class="kpi-sub">إنجاز <span class="ltr">${pct}%</span></div></div>
+        <div class="kpi-card"><div class="kpi-label">جاري التنفيذ</div><div class="kpi-val" style="color:#60A5FA">${active}</div><div class="kpi-sub">تحت العمل اليومي</div></div>
+        <div class="kpi-card" style="${alerts.length ? 'border-color:rgba(239,68,68,0.45);cursor:pointer' : 'cursor:pointer'}" data-jump-alerts="1">
+          <div class="kpi-label">إشعارات طارئة</div>
+          <div class="kpi-val" style="color:${alerts.length ? '#F87171' : '#34D399'}">${alerts.length}</div>
+          <div class="kpi-sub">${alerts.length ? 'اضغط للرد الفوري' : 'لا توجد عوائق'}</div>
+        </div>
+      `;
+
+      const prods = ["Reels to State", "Coaches Website", "Real Estate Website"];
+      document.getElementById("products-strip").innerHTML = prods.map(prod => {
+        const pt = tasks.filter(t => t.product === prod);
+        const pd = pt.filter(t => t.status === "مكتمل").length;
+        const pp = pt.length ? Math.round((pd / pt.length) * 100) : 0;
+        return `
+          <div class="prod-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <strong class="ltr" style="font-size:14.5px;">${prod}</strong>
+              <span class="pill pill-done">${pd}/${pt.length}</span>
+            </div>
+            <div class="prog-track"><div class="prog-fill" style="width:${pp}%"></div></div>
+            <div style="font-size:12px;color:var(--text-muted);">الإنجاز <span class="ltr">${pp}%</span> · ${pt.filter(t=>t.status==='جاري التنفيذ').length} جاري</div>
+          </div>
+        `;
+      }).join("");
+
+      const pHtml = (hub) => PARTNERS.map(p => {
+        const pt = (appState.data.tasks[p.key] && appState.data.tasks[p.key].daily) || [];
+        const pd = pt.filter(t => t.status === "مكتمل").length;
+        const pa = pt.filter(t => t.status === "جاري التنفيذ").length;
+        const pu = pt.filter(t => t.priority === "طارئ" && t.replyStatus !== "تم الرد").length;
+        return `
+          <div class="partner-pill-card ${hub && appState.selectedPartner === p.key ? 'selected' : ''}" data-partner="${p.key}" data-jump="${hub ? '0' : '1'}">
+            ${pu ? `<span class="p-dot-urgent">طارئ ${pu}</span>` : ''}
+            <div class="p-avatar">${p.name.slice(0,1)}</div>
+            <div class="p-name">${p.name}</div>
+            <div class="p-dept ltr">${p.dept}</div>
+            <div class="p-stats"><span>منجز ${pd}</span><span>·</span><span>جاري ${pa}</span></div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("overview-partners").innerHTML = pHtml(false);
+      document.getElementById("hub-partners-selector").innerHTML = pHtml(true);
+
+      renderCalendar(tasks);
+      renderPartnerPanel();
+      renderAccounting();
+      renderIdeas();
+      renderAlerts(alerts);
+    }
+
+    function renderCalendar(tasks) {
+      const fp = document.getElementById("flt-partner").value;
+      const fprod = document.getElementById("flt-product").value;
+      const fst = document.getElementById("flt-status").value;
+      const res = tasks.filter(t =>
+        (fp === "all" || t.partnerKey === fp) &&
+        (fprod === "all" || t.product === fprod) &&
+        (fst === "all" || t.status === fst)
+      );
+      document.getElementById("calendar-list").innerHTML = res.length
+        ? res.map(taskCardHtml).join("")
+        : `<div class="empty-state">لا توجد مهام مطابقة للفلاتر المختارة</div>`;
+    }
+
+    function renderPartnerPanel() {
+      const p = PARTNERS.find(x => x.key === appState.selectedPartner) || PARTNERS[0];
+      const pData = appState.data.tasks[p.key] || { daily: [], leader: [] };
+      const daily = pData.daily.map((r, i) => ({ ...r, uid: `${p.key}_${i}`, partnerKey: p.key, partnerName: p.name, partnerDept: p.dept, sheetId: p.sheetId }));
+      const leader = pData.leader || [];
+
+      const tabs = [
+        { id: "all", lbl: `الكل (${daily.length})` },
+        { id: "active", lbl: "الجاري" },
+        { id: "done", lbl: "المكتمل" },
+        { id: "notes", lbl: "الملاحظات" },
+        { id: "leader", lbl: `التيم ليدر (${leader.length})` }
+      ];
+
+      let body = "";
+      if (appState.partnerSubTab === "leader") {
+        body = leader.length ? `<div class="card-grid">${leader.map(l => `
+          <article class="task-card">
+            <div class="tc-top"><span class="pill pill-prod">${l.product}</span><span class="pill pill-done">${l.migrated || "تكليف"}</span></div>
+            <div class="tc-title">${l.details}</div>
+            <div class="tc-meta"><span>التوقيت: ${l.timing || "—"}</span><span class="ltr">${l.deadline || "—"}</span></div>
+          </article>
+        `).join("")}</div>` : `<div class="empty-state">لا توجد تكليفات من التيم ليدر حالياً</div>`;
+      } else {
+        let rows = daily;
+        if (appState.partnerSubTab === "active") rows = daily.filter(r => r.status === "جاري التنفيذ" || r.status === "قيد الانتظار");
+        else if (appState.partnerSubTab === "done") rows = daily.filter(r => r.status === "مكتمل");
+        else if (appState.partnerSubTab === "notes") rows = daily.filter(r => r.note && r.note.trim());
+        body = rows.length ? `<div class="card-grid">${rows.map(taskCardHtml).join("")}</div>` : `<div class="empty-state">لا توجد مهام في هذا التبويب</div>`;
+      }
+
+      document.getElementById("partner-detail-panel").innerHTML = `
+        <div class="sec-head" style="margin-top:0;">
+          <div class="sec-title">${p.name} <span class="pill pill-prod" style="margin-right:6px;">${p.dept}</span></div>
+          <a class="btn-sheet-ghost" href="https://docs.google.com/spreadsheets/d/${p.sheetId}/edit" target="_blank" rel="noopener noreferrer">فتح الشيت ↗</a>
+        </div>
+        <div class="filter-row">
+          ${tabs.map(t => `<button class="chip-btn ${appState.partnerSubTab === t.id ? 'active' : ''}" data-subtab="${t.id}">${t.lbl}</button>`).join("")}
+        </div>
+        ${body}
+      `;
+    }
+
+    function renderAccounting() {
+      const acc = appState.data.accounting || { tx: [], partners: [], products: [], depts: [] };
+      const tx = acc.tx || [];
+      const rev = tx.filter(x => x.type === "إيراد").reduce((s, x) => s + x.amount, 0);
+      const exp = tx.filter(x => x.type === "مصروف").reduce((s, x) => s + x.amount, 0);
+      const contrib = tx.filter(x => x.type === "مساهمة شريك").reduce((s, x) => s + x.amount, 0);
+      const profit = rev - exp;
+      const cashBalance = (rev + contrib) - exp;
+
+      document.getElementById("acc-kpis").innerHTML = `
+        <div class="kpi-card"><div class="kpi-label">إجمالي الإيرادات</div><div class="kpi-val" style="color:#34D399">${fmtEgp(rev)}</div><div class="kpi-sub">مبيعات المنتجات</div></div>
+        <div class="kpi-card"><div class="kpi-label">إجمالي المصروفات</div><div class="kpi-val" style="color:#F87171">${fmtEgp(exp)}</div><div class="kpi-sub">تشغيل + إعلانات + تقنية</div></div>
+        <div class="kpi-card"><div class="kpi-label">صافي الربح التشغيلي</div><div class="kpi-val" style="color:${profit >= 0 ? '#34D399' : '#F87171'}">${fmtEgp(profit)}</div><div class="kpi-sub">هامش ${rev ? Math.round((profit/rev)*100) : 0}%</div></div>
+        <div class="kpi-card"><div class="kpi-label">الرصيد النقدي بالخزينة</div><div class="kpi-val" style="color:#60A5FA">${fmtEgp(cashBalance)}</div><div class="kpi-sub">شامل مساهمات الشركاء</div></div>
+      `;
+
+      // Wallets computed live from tx
+      const walletNames = ["إنستا باي", "حساب بنكي", "فودافون كاش", "كاش في اليد"];
+      document.getElementById("acc-wallets").innerHTML = walletNames.map(w => {
+        const inAmt = tx.filter(x => x.wallet === w && (x.type === "إيراد" || x.type === "مساهمة شريك")).reduce((s,x)=>s+x.amount,0);
+        const outAmt = tx.filter(x => x.wallet === w && (x.type === "مصروف" || x.type === "سلفة شريك")).reduce((s,x)=>s+x.amount,0);
+        const bal = inAmt - outAmt;
+        return `<div class="row-line">
+          <span>${w}</span>
+          <strong style="color:${bal >= 0 ? '#34D399' : '#F87171'}">${fmtEgp(bal)}</strong>
+        </div>`;
+      }).join("");
+
+      // Partners current account
+      document.getElementById("acc-partners").innerHTML = (acc.partners || []).map(p => `
+        <div class="row-line">
+          <span><strong>${p.name}</strong> <span style="font-size:11.5px;color:var(--text-muted);">${p.status || ""}</span></span>
+          <strong style="color:${p.net > 0 ? '#60A5FA' : (p.net < 0 ? '#F87171' : '#A1A1AA')}">${fmtEgp(p.net)}</strong>
+        </div>
+      `).join("");
+
+      // Products P&L
+      document.getElementById("acc-products").innerHTML = (acc.products || []).map(p => `
+        <div class="row-line">
+          <span class="ltr" style="font-weight:700;">${p.name}</span>
+          <strong style="color:${p.net >= 0 ? '#34D399' : '#F87171'}">${fmtEgp(p.net)}</strong>
+        </div>
+      `).join("");
+
+      // Dept Expenses
+      document.getElementById("acc-depts").innerHTML = (acc.depts || []).map(d => `
+        <div class="row-line">
+          <span class="ltr" style="font-weight:700;">${d.name}</span>
+          <span><strong>${fmtEgp(d.exp)}</strong> <span style="font-size:11.5px;color:var(--text-muted);">(${d.pct})</span></span>
+        </div>
+      `).join("");
+
+      // Filtered Transactions
+      const fType = document.getElementById("flt-tx-type").value;
+      const fProd = document.getElementById("flt-tx-prod").value;
+      const filteredTx = tx.filter(x => (fType === "all" || x.type === fType) && (fProd === "all" || x.product === fProd));
+
+      document.getElementById("acc-tx-list").innerHTML = filteredTx.length ? filteredTx.map(x => {
+        const pillCls = x.type === "إيراد" ? "pill-done" : (x.type === "مصروف" ? "pill-urgent" : "pill-active");
+        return `
+          <article class="task-card" style="cursor:default;">
+            <div class="tc-top">
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                <span class="pill ${pillCls}">${x.type}</span>
+                <span class="pill pill-prod">${x.product}</span>
+              </div>
+              <strong style="font-size:15px;color:${x.type === 'مصروف' ? '#F87171' : '#34D399'}">${fmtEgp(x.amount)}</strong>
+            </div>
+            <div class="tc-title" style="font-size:14px;">${x.desc}</div>
+            <div class="tc-meta">
+              <span>${x.actor} · ${x.wallet}</span>
+              <span class="ltr">${x.date} · ${x.id}</span>
+            </div>
+          </article>
+        `;
+      }).join("") : `<div class="empty-state">لا توجد حركات مالية مطابقة للفلاتر</div>`;
+    }
+
+    function renderIdeas() {
+      const ideas = appState.data.ideas || [];
+      document.getElementById("ideas-partners-selector").innerHTML = PARTNERS.map(p => {
+        const count = ideas.filter(x => x.partner === p.name).length;
+        const selected = appState.selectedIdeaPartner === p.name;
+        return `
+          <div class="partner-pill-card ${selected ? 'selected' : ''}" data-idea-partner="${p.name}">
+            <div class="p-avatar" style="background:var(--purple-soft);color:#C084FC;">${p.name.slice(0,1)}</div>
+            <div class="p-name">${p.name}</div>
+            <div class="p-dept ltr">${p.dept}</div>
+            <div class="p-stats"><span>${count} فكرة مسجلة</span></div>
+          </div>
+        `;
+      }).join("");
+
+      const allBtn = document.getElementById("idea-btn-all");
+      if (allBtn) allBtn.classList.toggle("active", appState.selectedIdeaPartner === "all");
+
+      const fProd = document.getElementById("flt-idea-prod").value;
+      const fSt = document.getElementById("flt-idea-status").value;
+      const filtered = ideas.filter(x =>
+        (appState.selectedIdeaPartner === "all" || x.partner === appState.selectedIdeaPartner) &&
+        (fProd === "all" || x.product === fProd) &&
+        (fSt === "all" || x.status === fSt)
+      );
+
+      document.getElementById("ideas-list").innerHTML = filtered.length ? filtered.map(x => `
+        <article class="task-card" style="cursor:default;">
+          <div class="tc-top">
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+              <span class="pill pill-purple">${x.partner}</span>
+              <span class="pill pill-prod">${x.product}</span>
+              ${x.priority ? `<span class="pill ${x.priority.includes('P0') ? 'pill-urgent' : 'pill-wait'}">${x.priority}</span>` : ''}
+            </div>
+            ${statusPill(x.status)}
+          </div>
+          <div class="tc-title">${x.desc}</div>
+          <div class="tc-meta">
+            <span>الفئة: ${x.category || "—"} · الأثر: <strong class="ltr">${x.impact || "—"}/5</strong></span>
+            <span class="ltr">${x.id} · ${x.version || ""}</span>
+          </div>
+          ${x.notes ? `<div class="tc-note"><span>${x.notes}</span></div>` : ''}
+        </article>
+      `).join("") : `<div class="empty-state">لا توجد أفكار مسجلة لهذا الشريك حالياً — يمكنك إضافتها في شيت الأفكار وستظهر هنا فوراً</div>`;
+    }
+
+    function renderAlerts(alerts) {
+      const el = document.getElementById("alerts-list");
+      if (!alerts.length) { el.innerHTML = `<div class="empty-state">لا توجد ملاحظات طارئة مفتوحة حالياً.</div>`; return; }
+      el.innerHTML = alerts.map(a => `
+        <div class="alert-card">
+          <div>
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="pill pill-urgent">طارئ</span><strong>${a.partnerName}</strong>
+              <span class="pill pill-prod">${a.product}</span>
+            </div>
+            <div style="font-size:15px;font-weight:800;margin-bottom:6px;">${a.note}</div>
+            <div style="font-size:12.5px;color:var(--text-muted);">المهمة: ${a.task} · الموعد: <span class="ltr">${a.deadline || "—"}</span></div>
+          </div>
+          <a class="btn-primary-red" href="https://docs.google.com/spreadsheets/d/${a.sheetId}/edit" target="_blank" rel="noopener noreferrer">فتح شيت ${a.partnerName} للرد ↗</a>
+        </div>
+      `).join("");
+    }
+
+    function openTaskModal(uid) {
+      const t = allTasks().find(x => x.uid === uid);
+      if (!t) return;
+      document.getElementById("task-modal-body").innerHTML = `
+        <div class="sheet-handle"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span class="pill pill-prod">${t.product}</span>${statusPill(t.status)}
+        </div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:14px;line-height:1.45;">${t.task}</h3>
+        <div class="modal-row"><span>الشريك المسؤول</span><strong>${t.partnerName} (${t.partnerDept})</strong></div>
+        <div class="modal-row"><span>مصدر المهمة</span><strong>${t.source || "ذاتي"}</strong></div>
+        <div class="modal-row"><span>الموعد النهائي</span><strong class="ltr">${t.deadline || "—"}</strong></div>
+        <div style="margin:14px 0;padding:12px;background:var(--bg-elevated);border-radius:12px;font-size:13.5px;">
+          <div style="color:var(--text-muted);font-size:12px;margin-bottom:4px;">ملاحظات الشريك:</div>
+          <div>${t.note || "لا توجد ملاحظات مسجلة"}</div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:16px;">
+          <a class="btn-primary-red" style="background:var(--accent-solid);flex:1;" href="https://docs.google.com/spreadsheets/d/${t.sheetId}/edit" target="_blank" rel="noopener noreferrer">فتح شيت ${t.partnerName} ↗</a>
+          <button class="chip-btn" id="close-modal-btn">إغلاق</button>
+        </div>
+      `;
+      document.getElementById("task-modal").classList.add("open");
+    }
+
+    const VIEW_TITLES = {
+      overview: "Telesco Tech OS",
+      calendar: "كاليندر المهام",
+      partners: "مهام الشركاء الـ 5",
+      accounting: "الحسابات والمالية",
+      ideas: "بنك الأفكار (5 شركاء)",
+      alerts: "الإشعارات الطارئة",
+      hub: "مركز السيستم (Drive)"
+    };
+
+    function toggleDrawer(open) {
+      document.getElementById("sidebar").classList.toggle("open", open);
+      document.getElementById("drawer-backdrop").classList.toggle("open", open);
+    }
+
+    function switchView(v) {
+      document.querySelectorAll(".view").forEach(el => el.classList.remove("active"));
+      document.querySelectorAll("[data-view]").forEach(el => el.classList.toggle("active", el.dataset.view === v));
+      const target = document.getElementById("view-" + v);
+      if (target) target.classList.add("active");
+      document.getElementById("header-page-title").textContent = VIEW_TITLES[v] || "Telesco Tech OS";
+      toggleDrawer(false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const fltP = document.getElementById("flt-partner");
+      PARTNERS.forEach(p => {
+        const o = document.createElement("option");
+        o.value = p.key; o.textContent = `${p.name} (${p.dept})`;
+        fltP.appendChild(o);
+      });
+
+      document.getElementById("btn-open-drawer").addEventListener("click", () => toggleDrawer(true));
+      document.getElementById("bnav-more-btn").addEventListener("click", () => toggleDrawer(true));
+      document.getElementById("drawer-backdrop").addEventListener("click", () => toggleDrawer(false));
+      document.getElementById("btn-sync-now").addEventListener("click", () => syncAll(false));
+
+      document.body.addEventListener("click", (e) => {
+        const navBtn = e.target.closest("[data-view]");
+        if (navBtn) { switchView(navBtn.dataset.view); return; }
+
+        if (e.target.closest("[data-jump-alerts]")) { switchView("alerts"); return; }
+
+        const ideaP = e.target.closest("[data-idea-partner]");
+        if (ideaP) {
+          appState.selectedIdeaPartner = ideaP.dataset.ideaPartner;
+          renderIdeas();
+          return;
+        }
+
+        const pCard = e.target.closest("[data-partner]");
+        if (pCard) {
+          appState.selectedPartner = pCard.dataset.partner;
+          appState.partnerSubTab = "all";
+          if (pCard.dataset.jump === "1") switchView("partners");
+          renderAll();
+          return;
+        }
+
+        const sub = e.target.closest("[data-subtab]");
+        if (sub) { appState.partnerSubTab = sub.dataset.subtab; renderPartnerPanel(); return; }
+
+        const tCard = e.target.closest("[data-open-task]");
+        if (tCard) { openTaskModal(tCard.dataset.openTask); return; }
+
+        if (e.target.id === "task-modal" || e.target.id === "close-modal-btn") {
+          document.getElementById("task-modal").classList.remove("open");
+        }
+      });
+
+      ["flt-partner", "flt-product", "flt-status"].forEach(id =>
+        document.getElementById(id).addEventListener("change", () => renderCalendar(allTasks()))
+      );
+      ["flt-tx-type", "flt-tx-prod"].forEach(id =>
+        document.getElementById(id).addEventListener("change", renderAccounting)
+      );
+      ["flt-idea-prod", "flt-idea-status"].forEach(id =>
+        document.getElementById(id).addEventListener("change", renderIdeas)
+      );
+
+      renderAll();
+      syncAll(true);
+
+      // Auto-sync every 45 seconds & on tab refocus so Drive edits appear immediately
+      setInterval(() => syncAll(true), 45000);
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) syncAll(true); });
+    });
+  </script>
+</body>
+</html>
